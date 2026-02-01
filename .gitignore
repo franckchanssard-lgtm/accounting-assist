@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+config/credentials.json
+config/token.json
+output/documents/
+output/reports/
+.venv/
+venv/
